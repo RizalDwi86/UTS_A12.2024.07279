@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+       <script type="text/JavaScript"src="js/atur1.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Kami - GamerZone.ID</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Gamer<span>Zone.ID</span></div>
+    <ul class="nav-links">
+      <li><a href="beranda.html">Beranda</a></li>
+      <li><a href="produk.html">Produk</a></li>
+      <li><a href="promo.html">Promo</a></li>
+      <li><a href="tentangkami.html" class="active">Tentang Kami</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
+    <div class="menu-toggle">&#9776;</div>
+  </nav>
+
+  <!-- HEADER -->
+  <section class="about-header">
+    <h1>Tentang GamerZone.ID</h1>
+    <p>Mengenal lebih dekat siapa kami, visi kami, dan semangat di balik pengalaman gaming terbaik untuk Anda.</p>
+  </section>
+
+  <!-- VISI MISI -->
+  <section class="about-content no-image">
+    <div class="about-text">
+      <h2>🎯 Visi Kami</h2>
+      <p>Menjadi pusat hiburan gaming terbaik di Indonesia dengan layanan berkualitas tinggi, perangkat terkini, dan lingkungan nyaman untuk semua gamer.</p>
+
+      <h2>🚀 Misi Kami</h2>
+      <ul>
+        <li>Menyediakan perangkat gaming terbaru dan terawat.</li>
+        <li>Menciptakan suasana komunitas gaming yang positif.</li>
+        <li>Memberikan pelayanan cepat, ramah, dan profesional.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TIM -->
+  <section class="team-section">
+    <h2>👥 Tim Kami</h2>
+    <div class="team-container">
+      <div class="team-card">
+        <h3>Rizal Dwi</h3>
+        <p>Founder & Developer</p>
+      </div>
+
+      <div class="team-card">
+        <h3>Vina</h3>
+        <p>Creative Designer</p>
+      </div>
+
+      <div class="team-card">
+        <h3>Yoga Satria</h3>
+        <p>Marketing Specialist</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+  © 2025 GamerZone.ID | Penyewaan PS & PC Gaming | By : Rizal Dwi Nur Rahman | NIM : A12.2024.07279
+  <span id="clock"></span>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

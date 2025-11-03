@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <script type="text/JavaScript"src="js/atur1.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - GamerZone.ID</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Gamer<span>Zone.ID</span></div>
+    <ul class="nav-links">
+      <li><a href="beranda.html">Beranda</a></li>
+      <li><a href="produk.html">Produk</a></li>
+      <li><a href="promo.html">Promo</a></li>
+      <li><a href="tentangkami.html">Tentang Kami</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+      <li><a href="login.html" class="active">Login</a></li>
+    </ul>
+    <div class="menu-toggle">&#9776;</div>
+  </nav>
+
+  <!-- LOGIN SECTION -->
+  <section class="login-section">
+    <div class="login-container">
+      <h1>Masuk ke GamerZone.ID</h1>
+      <form class="login-form" action="#" method="post">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit" class="btn-utama">Login</button>
+        <p>Belum punya akun? <a href="#" id="showRegister">Daftar Sekarang</a></p>
+      </form>
+
+      <!-- REGISTER FORM (DISSEMBUNYIKAN AWALNYA) -->
+      <form class="register-form" action="#" method="post" style="display:none;">
+        <h1>Buat Akun Baru</h1>
+        <input type="text" name="nama" placeholder="Nama Lengkap" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit" class="btn-utama">Daftar</button>
+        <p>Sudah punya akun? <a href="#" id="showLogin">Masuk di sini</a></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 GamerZone.ID | Penyewaan PS & PC Gaming | By : Rizal Dwi Nur Rahman | NIM : A12.2024.07279
+    <span id="clock"></span>
+  </footer>
+
+  <script>
+    // Menu toggle
+    const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Form switch (login <-> register)
+    const showRegister = document.getElementById('showRegister');
+    const showLogin = document.getElementById('showLogin');
+    const loginForm = document.querySelector('.login-form');
+    const registerForm = document.querySelector('.register-form');
+
+    showRegister.addEventListener('click', (e) => {
+      e.preventDefault();
+      loginForm.style.display = 'none';
+      registerForm.style.display = 'block';
+    });
+
+    showLogin.addEventListener('click', (e) => {
+      e.preventDefault();
+      registerForm.style.display = 'none';
+      loginForm.style.display = 'block';
+    });
+  </script>
+</body>
+</html>

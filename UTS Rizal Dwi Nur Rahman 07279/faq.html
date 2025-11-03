@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+       <script type="text/JavaScript"src="js/atur1.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ - GamerZone.ID</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Gamer<span>Zone.ID</span></div>
+    <ul class="nav-links">
+      <li><a href="beranda.html">Beranda</a></li>
+      <li><a href="produk.html">Produk</a></li>
+      <li><a href="promo.html">Promo</a></li>
+      <li><a href="tentangkami.html">Tentang Kami</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+      <li><a href="faq.html" class="active">FAQ</a></li>
+    </ul>
+    <div class="menu-toggle">&#9776;</div>
+  </nav>
+
+  <!-- HEADER -->
+  <section class="faq-header">
+    <h1>Pertanyaan yang Sering Diajukan</h1>
+    <p>Temukan jawaban atas pertanyaan umum tentang layanan GamerZone.ID.</p>
+  </section>
+
+  <!-- DAFTAR FAQ -->
+  <section class="faq-section">
+    <div class="faq-container">
+      <div class="faq-item">
+        <h3>1. Apakah saya perlu membuat akun untuk menyewa perangkat?</h3>
+        <p>Tidak wajib, tetapi memiliki akun akan memudahkan proses pemesanan dan mendapatkan promo eksklusif.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>2. Apa saja syarat untuk menyewa PS atau PC Gaming?</h3>
+        <p>Anda hanya perlu membawa kartu identitas (KTP/KTM) dan melakukan pembayaran sesuai durasi sewa.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>3. Apakah GamerZone.ID buka setiap hari?</h3>
+        <p>Ya! Kami buka setiap hari mulai pukul 10.00 hingga 02.00 WIB.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>4. Bisakah saya melakukan reservasi online?</h3>
+        <p>Tentu saja! Anda bisa melakukan pemesanan online melalui halaman Produk atau langsung melalui WhatsApp kami.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>5. Apakah tersedia paket langganan mingguan atau bulanan?</h3>
+        <p>Ya, kami menyediakan paket khusus untuk pelanggan tetap dengan harga yang lebih hemat.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+   © 2025 GamerZone.ID | Penyewaan PS & PC Gaming | By : Rizal Dwi Nur Rahman | NIM : A12.2024.07279
+   <span id="clock"></span>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

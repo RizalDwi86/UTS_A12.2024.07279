@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+        <script type="text/JavaScript"src="js/atur1.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produk - GamerZone.ID</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Gamer<span>Zone.ID</span></div>
+    <ul class="nav-links">
+      <li><a href="beranda.html">Beranda</a></li>
+      <li><a href="produk.html" class="active">Produk</a></li>
+      <li><a href="promo.html">Promo</a></li>
+      <li><a href="tentangkami.html">Tentang Kami</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
+    <div class="menu-toggle">&#9776;</div>
+  </nav>
+
+  <!-- HEADER PRODUK -->
+  <section class="produk-header">
+    <h1>Daftar Produk Sewa</h1>
+    <p>Pilih perangkat gaming favoritmu dan nikmati pengalaman terbaik bersama GamerZone.ID!</p>
+  </section>
+
+  <!-- DAFTAR PRODUK -->
+  <section class="produk-list">
+    <div class="produk-card">
+      <img src="image/PS 5 Setup.webp" alt="PS5">
+      <h3>PlayStation 5</h3>
+      <p>Grafis 4K, SSD super cepat, DualSense Controller.</p>
+      <span>Rp 25.000 / jam</span>
+      <a href="#" class="btn-utama">Sewa Sekarang</a>
+    </div>
+
+    <div class="produk-card">
+      <img src="image/PC Gaming Setup.webp" alt="PC Gaming">
+      <h3>PC Gaming RTX</h3>
+      <p>Prosesor i7, RTX 3060, RAM 16GB — performa tanpa kompromi.</p>
+      <span>Rp 20.000 / jam</span>
+      <a href="#" class="btn-utama">Sewa Sekarang</a>
+    </div>
+
+    <div class="produk-card">
+      <img src="image/PS 4 Pro Setup.jpg" alt="PS4">
+      <h3>PlayStation 4 Pro</h3>
+      <p>Full HD gaming, cocok untuk multiplayer seru bareng teman.</p>
+      <span>Rp 15.000 / jam</span>
+      <a href="#" class="btn-utama">Sewa Sekarang</a>
+    </div>
+
+    <div class="produk-card">
+      <img src="image/Vr Setup.webp" alt="VR Set">
+  <h3>VR Set Experience</h3>
+  <p>Rasakan sensasi bermain di dunia virtual dengan perangkat VR terbaru kami.</p>
+  <span>Rp 30.000 / jam</span>
+  <a href="#" class="btn-utama">Sewa Sekarang</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 GamerZone.ID | Penyewaan PS & PC Gaming | By: Rizal Dwi Nur Rahman | NIM : A12.2024.07279
+     <span id="clock"></span></A12>
+  </footer>
+
+  <script>
+    // Menu Toggle
+    const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

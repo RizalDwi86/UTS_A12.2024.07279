@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <script type="text/JavaScript"src="js/atur1.js"></script> 
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Promo - GamerZone.ID</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Gamer<span>Zone.ID</span></div>
+    <ul class="nav-links">
+      <li><a href="beranda.html">Beranda</a></li>
+      <li><a href="produk.html">Produk</a></li>
+      <li><a href="promo.html" class="active">Promo</a></li>
+      <li><a href="tentangkami.html">Tentang Kami</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
+    <div class="menu-toggle">&#9776;</div>
+  </nav>
+
+  <!-- HEADER PROMO -->
+  <section class="promo-header">
+    <h1>Promo & Diskon Spesial</h1>
+    <p>Jangan lewatkan penawaran terbaik dari GamerZone.ID — waktu terbatas!</p>
+  </section>
+
+  <!-- DAFTAR PROMO -->
+  <section class="promo-list">
+    <div class="promo-card">
+      <h3>Diskon 20% Sewa PS5 Weekend</h3>
+      <p>Setiap Jumat–Minggu, nikmati potongan harga 20% untuk semua paket PS5.</p>
+      <span>Berlaku hingga: 30 November 2025</span>
+    </div>
+
+    <div class="promo-card">
+      <h3>Paket Malam Gaming</h3>
+      <p>Sewa 5 jam, bayar hanya 4 jam! Khusus untuk penyewaan malam pukul 20.00–02.00.</p>
+      <span>Berlaku setiap hari!</span>
+    </div>
+
+    <div class="promo-card">
+      <h3>VR Experience Gratis 1 Jam</h3>
+      <p>Sewa minimal 3 jam perangkat VR, dapatkan 1 jam tambahan gratis!</p>
+      <span>Berlaku hingga: 15 Desember 2025</span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 GamerZone.ID | Penyewaan PS & PC Gaming | By : Rizal Dwi Nur Rahman | NIM : A12.2024.07279
+    <span id="clock"></span>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

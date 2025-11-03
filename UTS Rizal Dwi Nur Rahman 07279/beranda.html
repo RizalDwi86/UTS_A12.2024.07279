@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <script type="text/JavaScript"src="js/atur1.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GamerZone.ID - Penyewaan PS & PC Gaming</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Gamer<span>Zone.ID</span></div>
+    <ul class="nav-links">
+      <li><a href="beranda.html" class="active">Beranda</a></li>
+      <li><a href="produk.html">Produk</a></li>
+      <li><a href="promo.html">Promo</a></li>
+      <li><a href="tentangkami.html">Tentang Kami</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
+
+    <!-- 🌗 Tombol Ganti Mode -->
+    <button id="modeToggle" class="mode-btn">🌙</button>
+
+    <div class="menu-toggle">&#9776;</div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Level Up Your Game Experience</h1>
+      <p>Sewa PS & PC Gaming dengan performa tinggi dan suasana nyaman. Waktunya tunjukkan skill-mu!</p>
+      <a href="produk.html" class="btn-utama">Mulai Sewa Sekarang</a>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHT SECTION -->
+  <section class="highlight">
+    <div class="highlight-box">
+      <h2>🎮 Konsol & PC Terbaru</h2>
+      <p>Rasakan performa maksimal dengan perangkat generasi terbaru.</p>
+    </div>
+    <div class="highlight-box">
+      <h2>💸 Harga Ramah Gamer</h2>
+      <p>Sewa mulai dari 10 ribuan per jam! Hemat tapi tetap seru.</p>
+    </div>
+    <div class="highlight-box">
+      <h2>🕹️ Ruang Gaming Nyaman</h2>
+      <p>Ruangan ber-AC, kursi ergonomis, dan monitor resolusi tinggi.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 GamerZone.ID | Penyewaan PS & PC Gaming | By: Rizal Dwi Nur Rahman | NIM : A12.2024.07279 
+    <span id="clock"></span></A12>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // Menu Toggle untuk tampilan mobile
+    const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // 🌗 Ganti Mode (Dark ↔️ Light)
+    const toggleBtn = document.getElementById("modeToggle");
+    const body = document.body;
+
+    toggleBtn.addEventListener("click", () => {
+      body.classList.toggle("light-mode");
+
+      if (body.classList.contains("light-mode")) {
+        toggleBtn.textContent = "🌞";
+        localStorage.setItem("mode", "light");
+      } else {
+        toggleBtn.textContent = "🌙";
+        localStorage.setItem("mode", "dark");
+      }
+    });
+
+    // simpan mode terakhir saat reload
+    if (localStorage.getItem("mode") === "light") {
+      body.classList.add("light-mode");
+      toggleBtn.textContent = "🌞";
+    }
+  </script>
+</body>
+</html>
